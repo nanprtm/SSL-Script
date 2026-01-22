@@ -3,9 +3,6 @@
 # ===========================================
 # Docker SSL Installer
 # ===========================================
-# Usage: 
-#   curl -fsSL https://raw.githubusercontent.com/yourusername/docker-ssl/main/install-docker.sh | sudo bash -s -- <domain> [email] [port]
-# ===========================================
 
 VERSION="1.0.0"
 

@@ -3,9 +3,6 @@
 # ===========================================
 # SSL Installer (Non-Docker / Standalone)
 # ===========================================
-# Usage: 
-#   curl -fsSL https://raw.githubusercontent.com/yourusername/docker-ssl/main/install-ssl-standalone.sh | sudo bash -s -- <domain> [email]
-# ===========================================
 
 VERSION="1.0.0"
 
