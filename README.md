@@ -4,7 +4,7 @@ One-command SSL setup using Let's Encrypt.
 
 ## Docker Environment
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yourusername/docker-ssl/main/install.sh | sudo bash -s -- yourdomain.com
+curl -fsSL https://raw.githubusercontent.com/yourusername/docker-ssl/main/install-docker.sh | sudo bash -s -- yourdomain.com
 ```
 
 ## Non-Docker / Standalone

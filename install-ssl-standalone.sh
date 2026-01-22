@@ -288,13 +288,3 @@ echo ""
 echo -e "${BLUE}Test your SSL:${NC}"
 echo "  https://www.ssllabs.com/ssltest/analyze.html?d=$DOMAIN"
 echo ""
-```
-
----
-
-**Updated repository structure:**
-```
-docker-ssl/
-├── install.sh                    # Docker version
-├── install-ssl-standalone.sh     # Non-Docker version
-└── README.md
